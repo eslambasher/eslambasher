@@ -2,7 +2,7 @@
 
 Software Engineer · AI Agent Orchestrator · Paris
 
-I design, build and run web and mobile applications, from the first conversation with the client to production, and I keep them running afterwards.
+I design, build and ship web and mobile applications. I take them from the first conversation with the client to production, and I keep them running afterwards.
 
 - For 8 years I've worked on the same production software, first as a full-stack engineer, then as tech lead, and now as head of engineering.
 - I build with AI agents that I design and orchestrate myself. Tests gate every merge, and I review everything before it ships.
